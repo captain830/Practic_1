@@ -1,0 +1,282 @@
+
+.start {
+
+background-color: #0A1172;
+border-radius: 20px;
+}
+
+.sec {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+}
+
+.sec ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 10px 20px;
+ }
+ 
+.sec ul li a {
+  position: relative; /* Required for pseudo-element */
+  color: orangered;
+  text-decoration: none; /* Remove default underline */
+  padding: 10px;
+  transition: color 0.3s ease;
+}
+ .sec ul li a::after {
+  content: '';
+  position: absolute;
+  right: 0; /* Start from the right */
+  bottom: 0;
+  width: 0%; /* Initially hidden */
+  height: 2px; /* Underline thickness */
+  background-color: orangered; /* Your hover color */
+  transition: width 0.3s ease; /* Animate only width */
+}
+
+/* Expand to left on hover */
+.sec ul li a:hover::after {
+  width: 100%; /* Full width */
+  left: 0; /* Stretch to left */
+  right: auto; /* Reset right position */
+}
+
+ span  {
+    color: green;
+    position: relative;
+ }
+main{
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-wrap: nowrap;
+    padding: 20px;
+    align-content: space-between;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 5px;
+    grid: repeat(2, 1fr);
+  }
+.intro {
+    font-size: 1.3em;
+    margin: auto;
+
+}
+
+.main h1 {
+    color: green;
+}
+.main span {
+    color: orangered;
+    font-weight: bold;
+}
+#calculator{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 0%, 15%);
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+    margin: 50px auto;
+}
+#display{
+ width: 100%;
+ padding: 15px;
+ font-size: 5em;
+ text-align: left;
+ color: white;
+ border: none;
+ background-color: hsl(0, 0%, 50%);
+
+}
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 15px;
+}
+
+button {
+  width: 80px;
+  height: 75px;
+  background-color: hsl(0, 0%, 30%);
+  font-size: 2em;
+  font-weight: bold;
+  color: white;
+  border-radius: 50%;
+  padding: 5px;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+    background-color: hsl(0, 0%, 40%);
+}
+button:active {
+    background-color: hsl(0, 0%, 50%);
+}
+.operator {
+    background-color: orangered;
+}
+.operator:hover {
+    background-color: hsl(0, 100%, 60%);
+}
+.operator:active {
+    background-color: hsl(0, 100%, 70%);
+}
+.site-footer {
+  background-color: #0A1172; /* Matches your header */
+  color: white;
+  padding: 40px 0 20px;
+  margin-top: 30px;
+  border-radius: 20px 20px 0 0;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  gap: 30px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-section h3 {
+  color: orangered;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #eee;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: orangered;
+}
+
+.footer-section p {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.newsletter-form button {
+  background-color: orangered;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.newsletter-form button:hover {
+  background-color: #ff7043;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 30px;
+}
+
+.footer-social {
+  margin-top: 15px;
+}
+
+.footer-social a {
+  color: white;
+  margin: 0 10px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: orangered;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+}
+.toggle-info {
+  display: none;
+  background-color: orangered;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .intro {
+    display: none; /* Hide initially, user can toggle */
+    text-align: center;
+  }
+
+  .toggle-info {
+    display: block;
+  }
+
+  #calculator {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1.4em;
+    border-radius: 10px;
+  }
+
+  #display {
+    font-size: 2.5em;
+    padding: 10px;
+  }
+
+  #keys {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+}

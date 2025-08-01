@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="java.css">
+    <title>Document</title>
+</head>
+<body>
+     <header class="start">
+    <div class="sec">
+    <h2>ON<span>LI</span>NE<span>SP</span>A</h2>
+      <ul>
+        <li><a href="/search.html">Home</a></li>
+        <li><a href="/java.html">Services</a></li>
+        <li><a href="/index.html">Pictures</a></li>
+        <li><a href="/calc.html">Calculator</a></li>
+          <li><a href="">Logout</a></li>
+      </ul>
+    </div>
+    </header>
+    <form>
+       <h1>Temperature Conversion</h1>
+        <input type="number" id="textbox" value="0"><br>
+
+        <input type="radio" id="tofarenheit" name="unit">
+        <label for="tofarenheit">Celcius → Fahrenheit</label><br>
+
+          <input type="radio" id="toCelcius" name="unit">
+        <label for="toCelcius">Fahrenheit → Celcius</label>
+
+        <button type="button" onclick="convert()">submit</button>
+        <p id="result"></p>
+    </form>
+<script src="java.js"></script>
+</body>
+</html>

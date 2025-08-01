@@ -1,0 +1,23 @@
+#content {
+    font-size: 10em;
+    text-align: center;
+    display: block;
+    font-family: Helvetica;
+}
+
+#btncontainer {
+    text-align: center;
+ }
+
+.button {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: #007BFF;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.button:hover {
+    background-color: #0056b3;
+}

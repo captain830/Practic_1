@@ -1,0 +1,104 @@
+body {
+    font-family: Arial,sana-serif;
+    background-color: hsl(0, 0%, 100%);
+} 
+
+.start {
+
+background-color: #0A1172;
+border-radius: 20px;
+}
+
+.sec {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+}
+
+.sec ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 10px 20px;
+ }
+ 
+.sec ul li a {
+  position: relative; /* Required for pseudo-element */
+  color: orangered;
+  text-decoration: none; /* Remove default underline */
+  padding: 10px;
+  transition: color 0.3s ease;
+}
+ .sec ul li a::after {
+  content: '';
+  position: absolute;
+  right: 0; /* Start from the right */
+  bottom: 0;
+  width: 0%; /* Initially hidden */
+  height: 2px; /* Underline thickness */
+  background-color: orangered; /* Your hover color */
+  transition: width 0.3s ease; /* Animate only width */
+}
+
+/* Expand to left on hover */
+.sec ul li a:hover::after {
+  width: 100%; /* Full width */
+  left: 0; /* Stretch to left */
+  right: auto; /* Reset right position */
+}
+
+ span  {
+    color: green;
+    position: relative;
+ }
+
+
+
+h1{
+    color: hsl(223, 100%, 64%);
+}
+
+form{
+    background-color: hsl(0, 1%, 58%);
+    text-align: center;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px hsl(0, 0%, 0% 0.3);
+}
+
+#textbox{
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid hsl(0, 0%, 0% 0.8);
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+button{
+    margin-top: 15px;
+    background-color: hsl(0, 100%, 60%);
+    color: white;
+    font-size: 1.5em;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: hsl(0, 100%, 50%);
+}
+
+#result {
+    font-size: 1.75em;
+    font-weight: bold;
+ }
